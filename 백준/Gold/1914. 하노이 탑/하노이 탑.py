@@ -1,0 +1,16 @@
+def hanoi(n, start, sub , end):
+    if n == 1:
+        print(start, end)
+        return
+    else:
+        hanoi(n-1,start, end, sub)
+        print(start, end)
+        hanoi(n-1,sub,start,end)
+
+n = int(input())
+
+move_cnt = 2**n - 1
+print(move_cnt)
+if n <=20:
+    hanoi(n, 1,2,3)
+

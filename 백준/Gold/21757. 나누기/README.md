@@ -1,0 +1,57 @@
+# [Gold II] 나누기 - 21757 
+
+[문제 링크](https://acmicpc.net/problem/21757) 
+
+### 성능 요약
+
+메모리: 4364 KB, 시간: 8 ms, 언어: C++20, 점수: 100점
+
+### 분류
+
+다이나믹 프로그래밍, 누적 합
+
+### 제출 일자
+
+2021년 05월 26일 16:02:41
+
+### 문제 설명
+
+<p>$N$개의 정수 수열 $A_1, A_2, \dots , A_N$이 주어진다. 수열을 각각이 연속된 네 부분으로 나누려고 한다. 단, 각 부분은 최소 하나의 수를 포함해야 한다. 또, 각 부분의 합은 모두 같아야 한다. 즉, 어떤 $i, j, k$ ($1 \le i &lt; j &lt; k &lt; N$)에 대해서 $[A_1, \dots,&nbsp;A_i], [A_{i+1}, \dots, A_j], [A_{j+1}, \dots, A_k], [A_{k+1}, \dots, A_N]$으로 나눈다.</p>
+
+<p>예를 들어 주어진 수열이 $4, −1, 2, 1, −3, 1, 2, 2, 1, 3$이라고 하자. 이 수열을 아래와 같이 나누면 각 부분의 합이 달라서 허용되는 형태가 아니다.</p>
+
+<p>$[4, −1, 2], [1, −3, 1, 2], [2, 1], [3]$</p>
+
+<p>아래과 같이 나눈 경우 각 부분의 합이 모두 같다.</p>
+
+<p>$[4, −1], [2, 1], [−3, 1, 2, 2, 1], [3]$</p>
+
+<p>아래와 같이 나눈 경우들도 각 부분의 합이 모두 같다.</p>
+
+<p>$[4, −1], [2, 1, −3, 1, 2], [2, 1], [3]$ 혹은 $[4, −1, 2, 1, −3], [1, 2], [2, 1], [3]$</p>
+
+<p>수열을 입력 받아 위와 같이 나눌 수 있는 가능한 방법의 개수를 계산하는 프로그램을 작성하라.</p>
+
+### 입력 
+
+ <p>첫 번째 줄에 수열의 길이 $N$이 주어진다.</p>
+
+<p>두 번째 줄에 $N$개의 정수 $A_1, A_2, \dots , A_N$이 공백 하나씩을 사이로 두고 주어진다.</p>
+
+### 출력 
+
+ <p>첫 번째 줄에 가능한 방법의 개수를 출력한다.</p>
+
+<p>출력 값이 매우 클 수 있으므로 C, C++ 언어에서는 <code>long long</code> 형의 변수를, Java에서는 <code>long</code> 형의 변수를 사용해야 한다.</p>
+
+### 서브태스크
+
+<div class="table-responsive"><table class="table table-bordered td-middle subtask-table" style="width: 100%;"><thead><tr><th style="width: 5%;">번호</th><th style="width: 5%;">배점</th><th style="width: 90%;">제한</th></tr></thead><tbody><tr data-subtask-id="1"><td>1</td><td>5</td><td class="subtask-body"><p>모든 $1 \le i \le N$에 대해 $A_i = 0$</p>
+</td></tr><tr data-subtask-id="2"><td>2</td><td>7</td><td class="subtask-body"><p>모든 $1 \le i \le N$에 대해 $A_i &gt; 0$</p>
+</td></tr><tr data-subtask-id="3"><td>3</td><td>4</td><td class="subtask-body"><p>모든 $1 \le i \le N$에 대해 $A_i \ge&nbsp;0$</p>
+</td></tr><tr data-subtask-id="4"><td>4</td><td>11</td><td class="subtask-body"><p>$N \le 10$</p>
+</td></tr><tr data-subtask-id="5"><td>5</td><td>19</td><td class="subtask-body"><p>$N \le 500$</p>
+</td></tr><tr data-subtask-id="6"><td>6</td><td>23</td><td class="subtask-body"><p>$N \le 5~000$</p>
+</td></tr><tr data-subtask-id="7"><td>7</td><td>31</td><td class="subtask-body"><p>추가 제약 조건 없음</p>
+</td></tr></tbody></table></div>
+

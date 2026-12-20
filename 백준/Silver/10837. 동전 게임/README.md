@@ -1,0 +1,105 @@
+# [Silver II] 동전 게임 - 10837 
+
+[문제 링크](https://acmicpc.net/problem/10837) 
+
+### 성능 요약
+
+메모리: 111328 KB, 시간: 2912 ms, 언어: PyPy3, 점수: 100점
+
+### 분류
+
+애드 혹, 수학
+
+### 제출 일자
+
+2025년 01월 24일 20:56:13
+
+### 문제 설명
+
+<p>영희와 동수는 동전 던지기 게임을 하고 있다. 이 게임은 K번 라운드로 구성되고 다음과 같은 규칙들을 따른다:</p>
+
+<ol>
+<li>한 라운드에서 영희와 동수는 한 번씩 동전을 던지고 항상 영희가 먼저 던진다.&nbsp;</li>
+<li>동전을 던져 앞면이 나오면 1점을 얻고, 뒷면이 나오면 점수를 얻지 못한다.&nbsp;</li>
+<li>한 명이 남은 기회에 모든 점수를 얻더라도 상대방이 현재까지 얻은 점수보다 작게 되면 게임 도중 어떤 시점에서도 게임은 바로 끝난다.&nbsp;</li>
+</ol>
+
+<p>0이상 K이하인 임의의 정수 M과 N에 대해서, 이것이 항상 게임이 끝난 후 영희와 동수가 얻는 점수가 되는 것은 아니다. 예를 들어서, K = 2인 경우에, M과 N의 모든 경우에 대해서, 이것이 영희와 동수가 얻는 점수가 될 수 있는 지의 여부는 다음 표와 같다:</p>
+
+<table class="table table-bordered" style="width:40%">
+<thead>
+<tr>
+<th>M</th>
+<th>N</th>
+<th>영희, 동수의 점수가 될 가능성</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>가능</td>
+</tr>
+<tr>
+<td>0</td>
+<td>1</td>
+<td>가능</td>
+</tr>
+<tr>
+<td>0</td>
+<td>2</td>
+<td>불가능</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0</td>
+<td>가능</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>가능</td>
+</tr>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>가능</td>
+</tr>
+<tr>
+<td>2</td>
+<td>0</td>
+<td>가능</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1</td>
+<td>가능</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>가능</td>
+</tr>
+</tbody>
+</table>
+
+<p>위 표에서 영희와 동수의 점수가 0과 2가 되는 것이 불가능한 이유는 두 번째 라운드에서 영희가 뒷면이 나와서 점수를 얻지 못하는 순간 게임의 규칙 3에 의해서 0과 1로 게임이 끝나기 때문이다.&nbsp;</p>
+
+<p>0이상 K이하인 정수 M과 N이 주어질 때, 이 두 정수가 각각 영희와 동수의 점수가 될 수 있는지 여부를 판별하는 프로그램을 작성하시오.</p>
+
+### 입력 
+
+ <p>첫 줄에 게임의 라운드 수를 나타내는 정수 K(1 ≤ K ≤ 1,000)가 주어진다. 두 번째 줄에는 입력의 개수를 나타내는 정수 C(1 ≤ C ≤ 100,000)가 주어진다. 다음 이어지는 C개의 줄 각각에는 하나의 입력을 나타내는 두 정수 M과 N(0 ≤ M, N ≤ K)이 주어진다.&nbsp;</p>
+
+### 출력 
+
+ <p>출력은 C개의 줄로 구성된다. 게임에서 영희와 동수의 점수가 각각 M과 N이 될 수 있다면 1, 아니면 0을 각 줄에 출력한다.&nbsp;</p>
+
+### 서브태스크
+
+<div class="table-responsive"><table class="table table-bordered td-middle subtask-table" style="width: 100%;"><thead><tr><th style="width: 5%;">번호</th><th style="width: 5%;">배점</th><th style="width: 90%;">제한</th></tr></thead><tbody><tr data-subtask-id="1"><td>1</td><td>9</td><td class="subtask-body"><p>K = 2</p>
+</td></tr><tr data-subtask-id="2"><td>2</td><td>19</td><td class="subtask-body"><p>K = 3</p>
+</td></tr><tr data-subtask-id="3"><td>3</td><td>21</td><td class="subtask-body"><p>K = 5</p>
+</td></tr><tr data-subtask-id="4"><td>4</td><td>51</td><td class="subtask-body"><p>원래의 제약조건 이외에 아무 제약조건이 없다.</p>
+</td></tr></tbody></table></div>
+

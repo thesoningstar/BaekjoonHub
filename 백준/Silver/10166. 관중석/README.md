@@ -1,0 +1,45 @@
+# [Silver I] 관중석 - 10166 
+
+[문제 링크](https://acmicpc.net/problem/10166) 
+
+### 성능 요약
+
+메모리: 2520 KB, 시간: 112 ms, 언어: C++20, 점수: 100점
+
+### 분류
+
+유클리드 호제법, 수학, 정수론, 집합과 맵
+
+### 제출 일자
+
+2021년 05월 26일 19:16:34
+
+### 문제 설명
+
+<p>KOI 공연장의 관중석에는 가운데에 있는 무대를 중심으로 반지름이 자연수인 동심원(중심이 같은 여러 원들) 위에 다음과 같이 좌석들이 배치되어 있다. 반지름이 1인 원 위에는 좌석이 1개, 반지름이 2인 원 위에는 좌석이 2개, 이런 식으로 반지름이 D 인 원 위에는 좌석이 D 개가 있다. 또한, 무대에서 정확히 북쪽 방향에는 모든 원들에 좌석이 있으며, 하나의 원 위에 있는 좌석들은 동일한 간격을 두고 배치되어 있다.&nbsp;</p>
+
+<p>이번 공연에 반지름이 D<sub>1</sub>보다 같거나 크고, D<sub>2</sub>(D<sub>1</sub> ≤ D<sub>2</sub>)보다 같거나 작은 원들에 배치된 좌석만을 활용하려고 한다. 단, 좌석을 점으로 간주했을 때, 다른 좌석에 의해 무대 중심이 가려지는 좌석은 사용하지 않고, 그렇지 않은 좌석은 모두 사용한다.</p>
+
+<p style="text-align: center;"><img alt="" src="https://upload.acmicpc.net/4efefa2f-be2b-4890-8111-4bfc62e999a3/-/preview/" style="width: 290px; height: 312px;"></p>
+
+<p>위 그림은 D<sub>1</sub> = 3, D<sub>2</sub> = 6일 때, 배치된 좌석 및 좌석의 사용 여부를 나타낸다. 숫자는 원의 반지름을 나타내고, ●은 공연에 사용되는 좌석, ⊗은 공연에 사용되지 않는 좌석을 나타낸다.&nbsp;</p>
+
+<p>원의 반지름 D<sub>1</sub>과 D<sub>2</sub>를 입력으로 받아 사용되는 좌석의 수를 출력하는 프로그램을 작성하라.</p>
+
+### 입력 
+
+ <p>첫 줄에 원의 반지름 D<sub>1</sub>과 D<sub>2</sub>가 양의 정수로 주어진다. 단, 1 ≤ D<sub>1</sub> ≤ D<sub>2</sub> ≤ 2,000이다.</p>
+
+### 출력 
+
+ <p>사용되는 좌석의 수를 나타내는 하나의 양의 정수를 출력한다.&nbsp;</p>
+
+### 서브태스크
+
+<div class="table-responsive"><table class="table table-bordered td-middle subtask-table" style="width: 100%;"><thead><tr><th style="width: 5%;">번호</th><th style="width: 5%;">배점</th><th style="width: 90%;">제한</th></tr></thead><tbody><tr data-subtask-id="1"><td>1</td><td>5</td><td class="subtask-body"><p>D<sub>1</sub> = D<sub>2</sub></p>
+</td></tr><tr data-subtask-id="2"><td>2</td><td>14</td><td class="subtask-body"><p>D<sub>1</sub> = 1, D<sub>2</sub> ≤ 10</p>
+</td></tr><tr data-subtask-id="3"><td>3</td><td>28</td><td class="subtask-body"><p>D<sub>2</sub> ≤ 50</p>
+</td></tr><tr data-subtask-id="4"><td>4</td><td>15</td><td class="subtask-body"><p>D<sub>2</sub> ≤ 300</p>
+</td></tr><tr data-subtask-id="5"><td>5</td><td>38</td><td class="subtask-body"><p>원래의 제약조건 이외에 아무 제약조건이 없다.</p>
+</td></tr></tbody></table></div>
+
